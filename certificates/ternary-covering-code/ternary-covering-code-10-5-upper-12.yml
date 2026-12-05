@@ -1,0 +1,22 @@
+constant: ternary-covering-code-10-5
+bound: upper
+value: 12
+kind: witness
+witness:
+  format: codewords
+  data: |
+    0020200100
+    1101011211
+    2212122022
+    0002021012
+    1110102120
+    2221210201
+    0200001110
+    1011112221
+    2122220002
+    0111112221
+    1222220002
+    2000001110
+submitted_by: ramuza0113-sketch
+date: 2026-12-05
+notes: 'Explicit 12-codeword ternary (10, 5) covering code constructed via quotient-coset and focused WalkSAT search.'

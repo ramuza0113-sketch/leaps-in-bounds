@@ -1,0 +1,16 @@
+constant: ternary-covering-code-12-7
+bound: upper
+value: 6
+kind: witness
+witness:
+  format: codewords
+  data: |
+    021001010211
+    102112121022
+    210220202100
+    012020200001
+    120101011112
+    201212122220
+submitted_by: ramuza0113-sketch
+date: 2026-12-05
+notes: 'Explicit 6-codeword ternary (12, 7) covering code constructed via quotient-coset and focused WalkSAT search.'
